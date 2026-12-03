@@ -53,8 +53,8 @@ Erros retornam `400 Bad Request` (dados inválidos) ou `404 Not Found` (tarefa i
 ## Como executar
 
 ```bash
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPO.git
-cd NOME-DO-REPO
+git clone https://github.com/Alyssonln/TaskManager.git
+cd TaskManager
 dotnet run --project TaskManager.API
 ```
 
